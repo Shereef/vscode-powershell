@@ -127,7 +127,7 @@ class StartAsLoginShellSettings extends PartialSettings {
 }
 
 class IntegratedConsoleSettings extends PartialSettings {
-    showOnStartup = true;
+    showOnStartup = false;
     startInBackground = false;
     focusConsoleOnExecute = true;
     useLegacyReadLine = false;

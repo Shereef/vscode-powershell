@@ -1054,8 +1054,8 @@
           },
           "powershell.integratedConsole.showOnStartup": {
             "type": "boolean",
-            "default": true,
-            "markdownDescription": "Shows the Extension Terminal when the PowerShell extension is initialized. When disabled, the pane is not opened on startup, but the Extension Terminal is still created in order to power the extension's features."
+            "default": false,
+            "markdownDescription": "Shows the Extension Terminal panel when the PowerShell extension is initialized. When disabled (the default), the Extension Terminal is still created to power language features such as IntelliSense, but the terminal panel is not opened automatically, avoiding focus disruption on startup."
           },
           "powershell.integratedConsole.startInBackground": {
             "type": "boolean",
@@ -1251,7 +1251,7 @@
             "media": {
               "markdown": "media/walkthrough.md"
             },
-            "description": "The PowerShell Extension Terminal will run whenever the extension starts in order to enable the its features.\n[Show Panel](command:PowerShell.ShowSessionConsole)\nIf you don't want the terminal panel to open on startup, you can keep the panel closed by configuring ``powershell.integratedConsole.showOnStartup`` in your settings.\n[Close Panel](command:PowerShell.ClosePanel)\n**Tip:** Use keyboard shortcut ``Ctrl+``` to open and close terminal."
+            "description": "The PowerShell Extension Terminal will run whenever the extension starts in order to enable its features.\n[Show Panel](command:PowerShell.ShowSessionConsole)\nBy default the terminal panel is not opened on startup. To open it automatically, set ``powershell.integratedConsole.showOnStartup`` to ``true`` in your settings.\n[Close Panel](command:PowerShell.ClosePanel)\n**Tip:** Use keyboard shortcut ``Ctrl+``` to open and close terminal."
           },
           {
             "id": "explore",
